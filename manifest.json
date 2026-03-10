@@ -1,0 +1,9 @@
+{
+  "name": "Mis Finanzas",
+  "short_name": "Finanzas",
+  "description": "App de finanzas personales",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F6F0",
+  "theme_color": "#1A1A2E"
+}
